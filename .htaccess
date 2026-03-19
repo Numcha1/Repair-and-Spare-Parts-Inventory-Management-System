@@ -1,0 +1,10 @@
+RewriteEngine On
+
+# Keep direct access to real files/directories.
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Route app pages through public/ entry files.
+RewriteRule ^(.*)$ public/$1 [L,QSA]
+

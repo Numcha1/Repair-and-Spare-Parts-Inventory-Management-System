@@ -1,0 +1,5 @@
+# อนุญาตให้เข้าถึงไฟล์รูปภาพได้
+<FilesMatch "\.(jpg|jpeg|png|gif)$">
+    Order Allow,Deny
+    Allow from all
+</FilesMatch>

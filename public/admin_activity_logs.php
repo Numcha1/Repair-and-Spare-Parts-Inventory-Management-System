@@ -1,0 +1,4 @@
+<?php
+chdir(__DIR__ . '/..');
+require __DIR__ . '/../src/pages/admin/admin_activity_logs.php';
+
