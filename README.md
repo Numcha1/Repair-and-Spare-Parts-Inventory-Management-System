@@ -60,7 +60,6 @@
 | Admin | `admin` | `admin123` |
 | Stock | `stock` | `stock123` |
 | Service | `service` | `service123` |
-| Service (เพิ่มเติม) | `service2` | `service123` |
 
 ## การทดสอบระบบ (Smoke Test)
 
